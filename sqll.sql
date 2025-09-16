@@ -1,0 +1,6 @@
+--insert into meslek(ıd,ad) values(1,'Öğretmen')
+--insert into meslek(ıd,ad) values (2,'Doktor')
+--insert into meslek(ıd,ad) values (3,'hakim')
+--insert into meslek (ıd,ad) values (5,'savcı')
+--insert into meslek(ıd,ad)  values (6,'hakim')
+--select * from musteri
